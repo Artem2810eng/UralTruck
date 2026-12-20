@@ -1,0 +1,10 @@
+﻿<Solution>
+  <Project Path="UralTruck.Vehicle.csproj" />
+  <Project Path="UralTruck.Core.csproj" />
+  <Project Path="UralTruck.Controls.csproj" />
+  <Project Path="UralTruck.CameraSystem.csproj" />
+  <Project Path="UralTruck.UI.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="UralTruck.Editor.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>

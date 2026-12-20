@@ -1,0 +1,16 @@
+{
+    "name": "UralTruck.AudioSystem",
+    "rootNamespace": "UralTruck.AudioSystem",
+    "references": [
+        "UralTruck.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

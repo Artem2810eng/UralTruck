@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a57b93c9ccd763449b83ba27dbe5776d, type: 3}
+  m_Name: Difficulty_Realism
+  m_EditorClassIdentifier: UralTruck.Core::UralTruck.Core.DifficultyProfile
+  displayName: "\u0420\u0435\u0430\u043B\u0438\u0437\u043C"
+  level: 1
+  allowAutomatic: 1
+  allowManual: 1
+  clutchRequired: 0
+  canStall: 0
+  absEnabled: 1
+  stabilityControlEnabled: 1
+  parkingHints: 1
+  wearMultiplier: 0.5
+  brakeOverheatEnabled: 0
+  tachograph: 1
